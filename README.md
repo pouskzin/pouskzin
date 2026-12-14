@@ -61,6 +61,6 @@ Sou **Desenvolvedor Full-Stack com foco em Back-End** e estudante de **Engenhari
 ---
 
 <p align="center">
-  <b>Aberto a oportunidades: estágio ou júnior em Back-End / Full-Stack.</b><br/>
+  <b>Aberto a oportunidades: júnior ou Pleno em Back-End / Full-Stack.</b><br/>
   📫 <a href="mailto:kaioaugustofreire@gmail.com">kaioaugustofreire@gmail.com</a> · 🌐 <a href="https://pouskdev.vercel.app/">pouskdev.vercel.app</a>
 </p>
