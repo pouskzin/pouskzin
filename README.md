@@ -1,14 +1,16 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Kaio Freire — Desenvolvedor Full-Stack & Back-End" width="100%"/>
+  <img src="./assets/banner-purple-pt.svg" alt="Kaio Freire — Desenvolvedor Full-Stack & Back-End" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://pouskdev.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/></a>
   <a href="https://www.linkedin.com/in/kaio-freire/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:kaioaugustofreire@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
-  <a href="https://pouskdev.vercel.app/assets/cv-pt.pdf"><img src="https://img.shields.io/badge/Currículo_PT-38bdf8?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Currículo PT"/></a>
-  <a href="https://pouskdev.vercel.app/assets/cv-en.pdf"><img src="https://img.shields.io/badge/Resume_EN-818cf8?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume EN"/></a>
+  <a href="https://pouskdev.vercel.app/assets/cv-pt.pdf"><img src="https://img.shields.io/badge/Currículo_PT-dc2626?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Currículo PT"/></a>
+  <a href="https://pouskdev.vercel.app/assets/cv-en.pdf"><img src="https://img.shields.io/badge/Resume_EN-f97316?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume EN"/></a>
 </p>
+
+<p align="center">🇧🇷 Português · <a href="./README.en.md">🇺🇸 English</a></p>
 
 ---
 
@@ -16,7 +18,7 @@
 
 Sou **Desenvolvedor Full-Stack com foco em Back-End** e estudante de **Engenharia de Software (UniFio)**. Construo **APIs REST com Java/Spring Boot e Node.js**, interfaces com **Next.js, React e TypeScript** e já tenho **2 produtos web em produção**.
 
-- 💼 Hoje: **Estagiário de Desenvolvimento Web e Automação** na Agência B5. Desenvolvo um CRM interno (Node.js + Next.js) e automações, Landing pages de alta conversão
+- 💼 Hoje: **Estagiário de Desenvolvimento Web e Automação** na Agência B5. Desenvolvo um CRM interno (Spring Boot + Next.js) e automações.
 - 🚀 Em produção: **[SempreSobra](https://sempresobra.com.br/)** (SaaS próprio de finanças) e **[Coitz Barbearia](https://coitz-barbearia.vercel.app/)**
 - 🎓 Técnico em Informática (IFPR) · Engenharia de Software (previsão: jun/2029)
 - 🌎 Inglês técnico · 🤝 Comunicativo, proativo e sempre aprendendo
@@ -54,13 +56,13 @@ Sou **Desenvolvedor Full-Stack com foco em Back-End** e estudante de **Engenhari
 ## 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pouskzin&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=pt-br" alt="Estatísticas"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pouskzin&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pouskzin&show_icons=true&theme=radical&hide_border=true&count_private=true&locale=pt-br" alt="Estatísticas"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pouskzin&layout=compact&theme=radical&hide_border=true&locale=pt-br" alt="Linguagens"/>
 </p>
 
 ---
 
 <p align="center">
-  <b>Aberto a oportunidades: júnior ou Pleno em Back-End / Full-Stack.</b><br/>
+  <b>Aberto a oportunidades: estágio ou júnior em Back-End / Full-Stack.</b><br/>
   📫 <a href="mailto:kaioaugustofreire@gmail.com">kaioaugustofreire@gmail.com</a> · 🌐 <a href="https://pouskdev.vercel.app/">pouskdev.vercel.app</a>
 </p>
