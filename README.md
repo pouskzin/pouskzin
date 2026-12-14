@@ -18,7 +18,7 @@
 
 Sou **Desenvolvedor Full-Stack com foco em Back-End** e estudante de **Engenharia de Software (UniFio)**. Construo **APIs REST com Java/Spring Boot e Node.js**, interfaces com **Next.js, React e TypeScript** e já tenho **2 produtos web em produção**.
 
-- 💼 Hoje: **Estagiário de Desenvolvimento Web e Automação** na Agência B5. Desenvolvo um CRM interno (Spring Boot + Next.js) e automações.
+- 💼 Hoje: **Estagiário de Desenvolvimento Web e Automação** na Agência B5. Desenvolvo um CRM interno (Node.js + Next.js), automações, Landing pages de alta conversão.
 - 🚀 Em produção: **[SempreSobra](https://sempresobra.com.br/)** (SaaS próprio de finanças) e **[Coitz Barbearia](https://coitz-barbearia.vercel.app/)**
 - 🎓 Técnico em Informática (IFPR) · Engenharia de Software (previsão: jun/2029)
 - 🌎 Inglês técnico · 🤝 Comunicativo, proativo e sempre aprendendo
